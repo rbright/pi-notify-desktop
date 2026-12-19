@@ -4,23 +4,11 @@
 
 `pi-notify-desktop` sends terminal OSC notifications when the [Pi agent](https://github.com/badlogic/pi-mono) finishes a turn and is waiting for your next input.
 
-npm package: `@rbright/pi-notify-desktop`
+> **Retired.** This extension is no longer maintained. It is no longer published to npm, and the repository will be archived.
 
-## Install into Pi (npm, recommended)
+## Install into Pi
 
-Global install:
-
-```bash
-pi install npm:@rbright/pi-notify-desktop
-```
-
-Project-local install (writes to `.pi/settings.json` in the current repo):
-
-```bash
-pi install -l npm:@rbright/pi-notify-desktop
-```
-
-Git install (optional fallback):
+Install from Git:
 
 ```bash
 pi install git:github.com/rbright/pi-notify-desktop
@@ -92,19 +80,3 @@ Run the extension directly during local development:
 bun install
 pi --no-extensions -e ./src/index.ts
 ```
-
-## Publishing (npm)
-
-Manual publish (`@rbright/pi-notify-desktop`):
-
-```bash
-bun run check
-npm publish --access public
-```
-
-Automated publish is available via GitHub Actions (`.github/workflows/publish.yml`) and runs on:
-- `workflow_dispatch`
-- tag pushes matching `v*`
-
-Required repository secret:
-- `NPM_TOKEN` (npm token with publish permission)

@@ -1,6 +1,7 @@
 {
   "name": "@rbright/pi-notify-desktop",
   "version": "0.1.1",
+  "private": true,
   "description": "OSC desktop notifications for Pi agent turn completion.",
   "type": "module",
   "license": "MIT",
@@ -12,18 +13,6 @@
   "homepage": "https://github.com/rbright/pi-notify-desktop#readme",
   "bugs": {
     "url": "https://github.com/rbright/pi-notify-desktop/issues"
-  },
-  "files": [
-    "src/index.ts",
-    "src/config.ts",
-    "src/notify.ts",
-    "src/protocol.ts",
-    "src/sanitize.ts",
-    "README.md",
-    "LICENSE"
-  ],
-  "publishConfig": {
-    "access": "public"
   },
   "keywords": [
     "pi-package",
@@ -39,7 +28,6 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "check": "bun run lint && bun run typecheck && bun run test",
-    "prepublishOnly": "bun run check",
     "precommit:install": "prek install",
     "precommit:run": "prek run --all-files"
   },
